@@ -1,0 +1,6 @@
+{
+  "name": "Node.js REST API",
+  "description": "API REST completa com Node.js, Express, JWT, Zod, Swagger e testes automatizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
